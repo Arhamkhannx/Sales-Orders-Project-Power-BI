@@ -51,11 +51,11 @@ Here are some of the things you can explore:
 
 ### Sales & Orders Dashboard
 
-![Dashboard Preview](dashboard.jpg)
+![Dashboard Preview](Project dashboard Power Bi.jpg)
 
 ### Power BI Report
 
-![Report Preview](report.jpg)
+![Report Preview](Project report Power Bi.jpg)
 
 💡 What I Learned
 
@@ -74,3 +74,5 @@ I'm continuing to improve my data analytics skills and looking forward to buildi
 👨‍💻 About Me
 
 Arham khan
+
+Aspiring Data Analyst | Power BI, SQL , tableau, Ms Excel, python, statistics, data visualization, DAX,& Data Analytics
