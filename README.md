@@ -51,11 +51,11 @@ Here are some of the things you can explore:
 
 ### Sales & Orders Dashboard
 
-![Dashboard Preview](Projectdashboard.jpg)
+![Dashboard Preview](Dashboard.jpg)
 
 ### Power BI Report
 
-![Report Preview](Projectreport.jpg)
+![Report Preview](Report.jpg)
 
 💡 What I Learned
 
