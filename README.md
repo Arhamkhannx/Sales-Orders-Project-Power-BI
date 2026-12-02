@@ -49,13 +49,15 @@ Here are some of the things you can explore:
 
 ## 📸 Dashboard Preview
 
+### Sales & Orders Report
+
+![Report Preview](Report.jpg)
+
+
 ### Sales & Orders Dashboard
 
 ![Dashboard Preview](Dashboard.jpg)
 
-### Power BI Report
-
-![Report Preview](Report.jpg)
 
 💡 What I Learned
 
