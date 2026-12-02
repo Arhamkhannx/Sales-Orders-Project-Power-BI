@@ -1,4 +1,4 @@
-📊 Sales & Orders Analysis Dashboard
+📊 Power BI Sales & Orders Analysis Dashboard
 
 Turning raw sales data into meaningful business insights!
 
@@ -77,4 +77,4 @@ I'm continuing to improve my data analytics skills and looking forward to buildi
 
 Arham khan
 
-Aspiring Data Analyst | Power BI, SQL , tableau, Ms Excel, python, statistics, data visualization, DAX,& Data Analytics
+Aspiring Data Analyst | Power BI, SQL , tableau,  Ms Excel,  python, statistics,  data visualization,  DAX,& Data Analytics
