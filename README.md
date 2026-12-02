@@ -47,7 +47,7 @@ Here are some of the things you can explore:
 - 🗺️ Geographical Analysis – Exploring sales across different cities.
 - 🎯 Interactive Filters – Filtering data by city and product category.
 
-## 📸 Dashboard Preview
+## 📸 Power Bi Report & Dashboard Preview
 
 ### Sales & Orders Report
 
